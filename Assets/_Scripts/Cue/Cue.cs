@@ -9,6 +9,7 @@ public class Cue : MonoBehaviour
     [SerializeField] private float minForce = 0f;
     [SerializeField] private float maxForce = 150f;
     [SerializeField] private float changeRate = 10f;
+    [SerializeField] private float tolerance = 0.2f;
 
     private float currentForce;
 
@@ -21,7 +22,7 @@ public class Cue : MonoBehaviour
 
     private void Update()
     {
-        if (whiteBall.velocity != Vector2.zero)
+        if (!ApproximateVector(whiteBall.velocity))
         {
             return;
         }
@@ -68,5 +69,11 @@ public class Cue : MonoBehaviour
         whiteBall.HitBall(-normalizedDirection *
                           currentForce); //pour donner un effet de "queue de billard" je dois mettre le - pour tirer à l'opposé d'où je clique avec la souris
         currentForce = minForce;
+    }
+
+    private bool ApproximateVector(Vector2 firstVector)
+    {
+        //pour avoir une valeur approximative et ne pas avoir besoin d'attendre d'avoir whiteBall.velocity != Vector2.zero puisque cela peut prendre beaucoup de temps à attendre Vector.zero
+        return firstVector.magnitude <= tolerance;
     }
 }

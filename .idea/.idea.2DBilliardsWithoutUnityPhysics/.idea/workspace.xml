@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="3327a117-9f6f-48aa-ace0-2b7fdfb4f2a5" name="Changes" comment="" />
+    <list default="true" id="3327a117-9f6f-48aa-ace0-2b7fdfb4f2a5" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.2DBilliardsWithoutUnityPhysics/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.2DBilliardsWithoutUnityPhysics/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Scripts/Cue/Cue.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Scripts/Cue/Cue.cs" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,10 +16,10 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/_Scripts/Cue/Cue.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 4
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="2myeo4PR02I1n7NWFKLF7nL8Nlb" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -24,16 +27,21 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "vue.rearranger.settings.migration": "true"
   },
   "keyToStringList": {
     "rider.external.source.directories": [
-      "C:\\Users\\e.dufour\\AppData\\Roaming\\JetBrains\\Rider2024.1\\resharper-host\\DecompilerCache",
-      "C:\\Users\\e.dufour\\AppData\\Roaming\\JetBrains\\Rider2024.1\\resharper-host\\SourcesCache",
-      "C:\\Users\\e.dufour\\AppData\\Local\\Symbols\\src"
+      "C:\\Users\\Patate Parfaite\\AppData\\Roaming\\JetBrains\\Rider2023.3\\resharper-host\\DecompilerCache",
+      "C:\\Users\\Patate Parfaite\\AppData\\Roaming\\JetBrains\\Rider2023.3\\resharper-host\\SourcesCache",
+      "C:\\Users\\Patate Parfaite\\AppData\\Local\\Symbols\\src"
     ]
   }
 }]]></component>
@@ -47,7 +55,7 @@
       <method v="2" />
     </configuration>
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="C:\Unity\Editor\2022.3.46f1\Editor\Unity.exe" />
+      <option name="EXE_PATH" value="E:\Unity\2022.3.46f1\Editor\Unity.exe" />
       <option name="PROGRAM_PARAMETERS" value="-projectPath C:\Unity\Projets\2DBilliardsWithoutUnityPhysics -debugCodeOptimization" />
       <option name="WORKING_DIRECTORY" value="C:\Unity\Projets\2DBilliardsWithoutUnityPhysics" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -55,7 +63,7 @@
       <method v="2" />
     </configuration>
     <configuration name="Unit Tests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="C:\Unity\Editor\2022.3.46f1\Editor\Unity.exe" />
+      <option name="EXE_PATH" value="E:\Unity\2022.3.46f1\Editor\Unity.exe" />
       <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath C:\Unity\Projets\2DBilliardsWithoutUnityPhysics -testResults Logs/results.xml -testPlatform EditMode -debugCodeOptimization" />
       <option name="WORKING_DIRECTORY" value="C:\Unity\Projets\2DBilliardsWithoutUnityPhysics" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -92,6 +100,7 @@
       <option name="presentableId" value="Default" />
       <updated>1728053415602</updated>
       <workItem from="1728053416017" duration="300000" />
+      <workItem from="1728058319982" duration="289000" />
     </task>
     <servers />
   </component>
