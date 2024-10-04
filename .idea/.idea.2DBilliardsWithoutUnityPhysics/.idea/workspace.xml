@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="3327a117-9f6f-48aa-ace0-2b7fdfb4f2a5" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.2DBilliardsWithoutUnityPhysics/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.2DBilliardsWithoutUnityPhysics/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Scripts/Cue/Cue.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Scripts/Cue/Cue.cs" afterDir="false" />
-    </list>
+    <list default="true" id="3327a117-9f6f-48aa-ace0-2b7fdfb4f2a5" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -100,7 +100,7 @@
       <option name="presentableId" value="Default" />
       <updated>1728053415602</updated>
       <workItem from="1728053416017" duration="300000" />
-      <workItem from="1728058319982" duration="289000" />
+      <workItem from="1728058319982" duration="610000" />
     </task>
     <servers />
   </component>
