@@ -11,6 +11,10 @@ public class Ball : MonoBehaviour
 
     private float friction = 0.99f;
 
+    private float gravity = 9.81f;
+
+    private float drag = -0.1f;
+
     protected virtual void Start()
     {
         Initialize();
@@ -25,16 +29,18 @@ public class Ball : MonoBehaviour
 
     protected void Update()
     {
-        ApplyVelocityOnBall();
+        ApplyVelocityWithFrictionOnBall();
         CheckWallCollisions();
         CheckOtherBalls();
     }
 
-    private void ApplyVelocityOnBall()
+    private void ApplyVelocityWithFrictionOnBall()
     {
+        Vector2 dragForce = drag * gravity * velocity;
+        
         ballTransform.position += (Vector3)(velocity * Time.deltaTime);
 
-        velocity *= friction;
+        velocity += dragForce * Time.deltaTime;
     }
 
     private void CheckOtherBalls()
