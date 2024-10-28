@@ -9,8 +9,6 @@ public class Ball : MonoBehaviour
 
     private Transform ballTransform;
 
-    private float friction = 0.99f;
-
     private float gravity = 9.81f;
 
     private float drag = -0.1f;
@@ -29,12 +27,12 @@ public class Ball : MonoBehaviour
 
     protected void Update()
     {
-        ApplyVelocityWithFrictionOnBall();
+        ApplyVelocityWithFriction();
         CheckWallCollisions();
         CheckOtherBalls();
     }
 
-    private void ApplyVelocityWithFrictionOnBall()
+    private void ApplyVelocityWithFriction()
     {
         Vector2 dragForce = drag * gravity * velocity;
         
